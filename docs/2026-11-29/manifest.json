@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "genere_le": "2026-11-29T14:03:22",
+ "genere_le": "2026-11-29T15:23:11",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 29 novembre\n\n1226 · Sacre de Saint Louis (miniature) en la cathédrale Notre-Dame de Reims\n1830 · Début de l'insurrection de Novembre, révolte des Polonais contre l'Empire russe\n1864 · Lors des guerres indiennes, la milice du Colorado massacre des hommes…\n1945 · Fondation de la république populaire fédérative de Yougoslavie\n1962 · Un accord franco-britannique est signé pour la création du projet d'avion…\n2012 · L'Assemblée générale des Nations unies reconnaît la Palestine comme État observateur…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1226 : Gennadii Saus i Segura · CC BY-SA 4.0 · Wikimedia Commons\n1830 : Auteur inconnu · CC BY-SA 3.0 · Wikimedia Commons\n1864 : The British Library · No restrictions · Wikimedia Commons\n1945 : Koreanovsky · Public domain · Wikimedia Commons\n2012 : United Nations · Public domain · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 29 novembre\n\n1226 · Sacre de Saint Louis (miniature) en la cathédrale Notre-Dame de Reims\n1830 · Début de l'insurrection de Novembre, révolte des Polonais contre l'Empire russe\n1864 · Lors des guerres indiennes, la milice du Colorado massacre des hommes…\n1945 · Fondation de la république populaire fédérative de Yougoslavie\n1962 · Un accord franco-britannique est signé pour la création du projet d'avion…\n2012 · L'Assemblée générale des Nations unies reconnaît la Palestine comme État observateur…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1226 : Gennadii Saus i Segura · CC BY-SA 4.0 · Wikimedia Commons\n1830 : Auteur inconnu · CC BY-SA 3.0 · Wikimedia Commons\n1864 : The British Library · No restrictions · Wikimedia Commons\n1945 : Koreanovsky · Public domain · Wikimedia Commons\n1962 : Spaceaero2 · CC BY-SA 3.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1226,
@@ -93,7 +93,15 @@
    "vues_wikipedia": 28984,
    "score": 10.924,
    "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Concorde_1_94-9-5_kix_%28cropped%29.jpg/1920px-Concorde_1_94-9-5_kix_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Spaceaero2",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Concorde_1_94-9-5_kix_(cropped).jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 2012,
@@ -103,15 +111,7 @@
    "vues_wikipedia": 3871,
    "score": 11.676,
    "url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%89tats_membres_de_l'Organisation_des_Nations_unies",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/UNITED_NATIONS_MEMBER_STATES.djvu/page1-1920px-UNITED_NATIONS_MEMBER_STATES.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "United Nations",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:UNITED_NATIONS_MEMBER_STATES.djvu",
-    "restrictions": ""
-   }
+   "photo": {}
   }
  ]
 }
