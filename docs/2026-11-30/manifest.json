@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "genere_le": "2026-11-30T16:43:08",
+ "genere_le": "2026-11-30T18:52:16",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 30 novembre\n\n1786 · Première loi au monde d'abolition de la peine de mort, à l'initiative de Léopold Ier…\n1918 · Abdication du roi Guillaume II de Wurtemberg, dernier souverain allemand à renoncer…\n1939 · Début de la guerre d'Hiver entre la Finlande et l'Union soviétique\n1961 · U Thant est élu secrétaire général des Nations unies\n1961 · Élection de U Thant, à la fonction de secrétaire général des Nations unies\n1979 · L'album The Wall, du groupe musical Pink Floyd, sort au Royaume-Uni. Il deviendra le…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1786 : Christine de Lorraine (1565-1637 ; grande-duchesse de Toscan · Public domain · Wikimedia Commons\n1918 : Gzen92 · CC BY-SA 4.0 · Wikimedia Commons\n1939 : Unknown author. · Public domain · Wikimedia Commons\n1961 : azugaldia · CC BY 2.0 · Wikimedia Commons\n1979 : JeanPaulGRingault · CC0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 30 novembre\n\n1786 · Première loi au monde d'abolition de la peine de mort, à l'initiative de Léopold Ier…\n1918 · Abdication du roi Guillaume II de Wurtemberg, dernier souverain allemand à renoncer…\n1930 · Première projection du film L'Âge d'or, de Luis Buñuel et Salvador Dalí…\n1939 · Début de la guerre d'Hiver entre la Finlande et l'Union soviétique\n1961 · U Thant est élu secrétaire général des Nations unies\n1961 · Élection de U Thant, à la fonction de secrétaire général des Nations unies\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1786 : Christine de Lorraine (1565-1637 ; grande-duchesse de Toscan · Public domain · Wikimedia Commons\n1918 : Gzen92 · CC BY-SA 4.0 · Wikimedia Commons\n1930 : Roger Higgins, World Telegram staff photographer · Public domain · Wikimedia Commons\n1939 : Unknown author. · Public domain · Wikimedia Commons\n1961 : COP PARIS · CC0 · Wikimedia Commons\n1961 : Gfuerst · CC BY-SA 3.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1786,
@@ -50,6 +50,24 @@
    }
   },
   {
+   "annee": 1930,
+   "titre": "Première projection du film L'Âge d'or, de Luis Buñuel et Salvador Dalí…",
+   "resume": "Salvador Dalí (Salvador Dalí i Domènech), marquis de Dalí de Púbol, né à Figueras le 11 mai 1904 et mort dans la même ville le 23 janvier 1989, est un peintre, sculpteur, graveur, scénariste et écrivain espagnol.",
+   "cle": "1930|Salvador Dalí",
+   "vues_wikipedia": 15139,
+   "score": 10.36,
+   "url": "https://fr.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Salvador_Dali_NYWTS.jpg/1920px-Salvador_Dali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Roger Higgins, World Telegram staff photographer",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Salvador_Dali_NYWTS.jpg",
+    "restrictions": ""
+   }
+  },
+  {
    "annee": 1939,
    "titre": "Début de la guerre d'Hiver entre la Finlande et l'Union soviétique",
    "resume": "Lorsque la Finlande refuse, l'URSS l'envahit. Trotter ou Stephen Kotkin) s'opposent à l'idée d'une volonté de conquête totale ou de renversement de régime.",
@@ -75,7 +93,15 @@
    "vues_wikipedia": 2982,
    "score": 11.449,
    "url": "https://fr.wikipedia.org/wiki/Secr%C3%A9taire_g%C3%A9n%C3%A9ral_des_Nations_unies",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Arriv%C3%A9e_des_chefs_d%27Etats_et_de_gouvernements_au_Bourget._Accueil_par_Fran%C3%A7ois_Hollande_et_Ban_Ki-moon%2C_Secr%C3%A9taire_G%C3%A9n%C3%A9ral_des_Nations_unies_%2822798593923%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "COP PARIS",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_des_chefs_d%27Etats_et_de_gouvernements_au_Bourget._Accueil_par_Fran%C3%A7ois_Hollande_et_Ban_Ki-moon,_Secr%C3%A9taire_G%C3%A9n%C3%A9ral_des_Nations_unies_(22798593923).jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1961,
@@ -86,30 +112,12 @@
    "score": 10.494,
    "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/General_Assembly_of_the_United_Nations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "auteur": "azugaldia",
-    "licence": "CC BY 2.0",
-    "licence_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:General_Assembly_of_the_United_Nations.jpg",
-    "restrictions": ""
-   }
-  },
-  {
-   "annee": 1979,
-   "titre": "L'album The Wall, du groupe musical Pink Floyd, sort au Royaume-Uni. Il deviendra le…",
-   "resume": "Le groupe enchaîne les succès au cours des années 1970 avec Wish You Were Here (1975), Animals (1977) et The Wall (1979), ce dernier donnant lieu à une adaptation cinématographique.",
-   "cle": "1979|Pink Floyd",
-   "vues_wikipedia": 19121,
-   "score": 10.563,
-   "url": "https://fr.wikipedia.org/wiki/Pink_Floyd",
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "auteur": "JeanPaulGRingault",
-    "licence": "CC0",
-    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Organisation_des_Nations_Unies_Geneve.JPG",
+    "auteur": "Gfuerst",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=16579383",
     "restrictions": ""
    }
   }
