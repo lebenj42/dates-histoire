@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "genere_le": "2026-12-01T23:41:18",
+ "genere_le": "2026-12-02T01:53:15",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 2 décembre\n\n1823 · Le président des États-Unis James Monroe expose devant le Congrès sa doctrine…\n1824 · Le roi Charles X de France décide la mise à la retraite…\n1845 · Le président américain James K. Polk expose devant le Congrès que la conquête de…\n1851 · Le président de la République française Louis-Napoléon Bonaparte déclenche un coup…\n1851 · Coup d'État du président non-rééligible de la IIe République française…\n1959 · À Fréjus, la rupture du barrage de Malpasset entraîne le déferlement d'une onde de…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1823 : Auteur inconnu · Public domain · Wikimedia Commons\n1824 : Jean-Auguste-Dominique Ingres · CC BY 3.0 · Wikimedia\n1845 : Unknown authorUnknown author, distributed by: Metro-Goldwyn- · Public domain · Wikimedia Commons\n1851 : Kefaire · CC0 · Wikimedia Commons\n1851 : Mayer &amp; Peirson, France · Public domain · Wikimedia Commons\n1959 : This illustration was made by (User:Royonx) and released und · CC0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 2 décembre\n\n1823 · Le président des États-Unis James Monroe expose devant le Congrès sa doctrine…\n1824 · Le roi Charles X de France décide la mise à la retraite…\n1845 · Le président américain James K. Polk expose devant le Congrès que la conquête de…\n1851 · Le président de la République française Louis-Napoléon Bonaparte déclenche un coup…\n1851 · Coup d'État du président non-rééligible de la IIe République française…\n1959 · À Fréjus, la rupture du barrage de Malpasset entraîne le déferlement d'une onde de…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1823 : Auteur inconnu · Public domain · Wikimedia Commons\n1824 : Henry Bone / After François Gérard · Public domain · Wikimedia Commons\n1851 : Kefaire · CC0 · Wikimedia Commons\n1851 : Mayer &amp; Peirson, France · Public domain · Wikimedia Commons\n1959 : This illustration was made by (User:Royonx) and released und · CC0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1823,
@@ -40,12 +40,12 @@
    "score": 11.592,
    "url": "https://fr.wikipedia.org/wiki/Charles_X",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Charles_X_In_1829.jpg",
-    "auteur": "Jean-Auguste-Dominique Ingres",
-    "licence": "CC BY 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-    "source": "Wikimedia",
-    "page": "https://commons.wikimedia.org/w/index.php?curid=7244988",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Charles_X_of_France_1.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "auteur": "Henry Bone / After François Gérard",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_X_of_France_1.PNG",
     "restrictions": ""
    }
   },
@@ -57,15 +57,7 @@
    "vues_wikipedia": 2939,
    "score": 11.437,
    "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_de_l'Ouest",
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Gregory_Peck_and_Debbie_Reynolds_How_the_West_Was_Won_still.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "auteur": "Unknown authorUnknown author, distributed by: Metro-Goldwyn-",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Gregory_Peck_and_Debbie_Reynolds_How_the_West_Was_Won_still.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 1851,
