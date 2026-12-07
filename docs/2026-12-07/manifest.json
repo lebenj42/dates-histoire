@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "genere_le": "2026-12-07T16:48:24",
+ "genere_le": "2026-12-07T18:56:38",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 7 décembre\n\n1877 · Démonstration du premier phonographe inventé par Thomas Edison\n1917 · Les États-Unis déclarent la guerre à l'Autriche-Hongrie lors de la Première Guerre…\n1933 · André Malraux reçoit le prix Goncourt\n1941 · À Hawaï, la Marine impériale japonaise attaque par surprise la base de Pearl Harbor…\n2016 · Au Pakistan, écrasement d'un avion près d'Abbottabad, avec 48 personnes à bord…\n2024 · La cathédrale Notre-Dame de Paris est solennellement rouverte…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1917 : Gzen92 · CC BY-SA 4.0 · Wikimedia Commons\n1933 : Roger Pic · Public domain · Wikimedia Commons\n1941 : Breata · CC BY-SA 4.0 · Wikimedia Commons\n2024 : Antonin Subtil · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 7 décembre\n\n1877 · Démonstration du premier phonographe inventé par Thomas Edison\n1917 · Les États-Unis déclarent la guerre à l'Autriche-Hongrie lors de la Première Guerre…\n1933 · André Malraux reçoit le prix Goncourt\n1941 · À Hawaï, la Marine impériale japonaise attaque par surprise la base de Pearl Harbor…\n2016 · Au Pakistan, écrasement d'un avion près d'Abbottabad, avec 48 personnes à bord…\n2024 · La cathédrale Notre-Dame de Paris est solennellement rouverte…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1877 : Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326) · Public domain · Wikimedia Commons\n1917 : Gzen92 · CC BY-SA 4.0 · Wikimedia Commons\n1933 : Roger Pic · Public domain · Wikimedia Commons\n1941 : Breata · CC BY-SA 4.0 · Wikimedia Commons\n2024 : Antonin Subtil · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1877,
@@ -21,7 +21,15 @@
    "vues_wikipedia": 9931,
    "score": 11.994,
    "url": "https://fr.wikipedia.org/wiki/Thomas_Edison",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edison_and_phonograph_edit2.jpg/1920px-Edison_and_phonograph_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1917,
