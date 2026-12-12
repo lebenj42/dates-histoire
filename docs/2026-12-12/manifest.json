@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "genere_le": "2026-12-11T23:09:03",
+ "genere_le": "2026-12-12T20:34:22",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 12 décembre\n\n1804 · L'Espagne déclare la guerre au Royaume-Uni lors des guerres napoléoniennes\n1901 · Le premier message transatlantique par télégraphie sans fil est reçu par Guglielmo…\n1917 · Accident ferroviaire de Saint-Michel-de-Maurienne dans les Alpes françaises\n1999 · Le pétrolier Erika fait naufrage au large du Finistère; dix mille tonnes…\n2000 · Sous l'égide de l'ONU, les accords d'Alger sont signés entre l'Éthiopie et l'Érythrée…\n2019 · En Algérie, l'élection présidentielle a lieu après deux reports…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1804 : Ruedi33a · CC BY-SA 4.0 · Wikimedia Commons\n1901 : This Photo was taken by Wolfgang Moroder. Feel free to use m · CC BY-SA 4.0 · Wikimedia Commons\n1917 : Florian Pépellin · CC BY-SA 4.0 · Wikimedia Commons\n1999 : Stephane Lesbats · CC BY 4.0 · Wikimedia Commons\n2000 : Skilla1st · CC BY-SA 3.0 · Wikimedia Commons\n2019 : State Duma of the Russian Federation · CC BY 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 12 décembre\n\n1804 · L'Espagne déclare la guerre au Royaume-Uni lors des guerres napoléoniennes\n1901 · Le premier message transatlantique par télégraphie sans fil est reçu par Guglielmo…\n1917 · Accident ferroviaire de Saint-Michel-de-Maurienne dans les Alpes françaises\n1999 · Le pétrolier Erika fait naufrage au large du Finistère; dix mille tonnes…\n2000 · La Cour suprême des États-Unis casse un jugement de la Floride…\n2000 · Sous l'égide de l'ONU, les accords d'Alger sont signés entre l'Éthiopie et l'Érythrée…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1804 : Ruedi33a · CC BY-SA 4.0 · Wikimedia Commons\n1901 : This Photo was taken by Wolfgang Moroder. Feel free to use m · CC BY-SA 4.0 · Wikimedia Commons\n1917 : Florian Pépellin · CC BY-SA 4.0 · Wikimedia Commons\n1999 : Stephane Lesbats · CC BY 4.0 · Wikimedia Commons\n2000 : Skilla1st · CC BY-SA 3.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1804,
@@ -87,6 +87,16 @@
   },
   {
    "annee": 2000,
+   "titre": "La Cour suprême des États-Unis casse un jugement de la Floride…",
+   "resume": "Fils de George H. Candidat à l'élection présidentielle de 2000, il l'emporte face au candidat du Parti démocrate, le vice-président sortant Al Gore, à l'issue d'une rude bataille, incluant un long et contesté recomptage en Floride.",
+   "cle": "2000|George W. Bush",
+   "vues_wikipedia": 24999,
+   "score": 10.796,
+   "url": "https://fr.wikipedia.org/wiki/George_W._Bush",
+   "photo": {}
+  },
+  {
+   "annee": 2000,
    "titre": "Sous l'égide de l'ONU, les accords d'Alger sont signés entre l'Éthiopie et l'Érythrée…",
    "resume": "La guerre entre l'Érythrée et l'Éthiopie s'est déroulée de mai 1998 à juin 2000.",
    "cle": "2000|Guerre entre l'Érythrée et l'Éthiopie",
@@ -100,24 +110,6 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "Wikimedia Commons",
     "page": "https://commons.wikimedia.org/wiki/File:Eritrean%E2%80%93Ethiopian_War_Map_1998.png",
-    "restrictions": ""
-   }
-  },
-  {
-   "annee": 2019,
-   "titre": "En Algérie, l'élection présidentielle a lieu après deux reports…",
-   "resume": "Candidat indépendant tout en étant membre du FLN, qui ne le soutient pas officiellement, il remporte au premier tour l'élection présidentielle de 2019, qui est marquée par une abstention record.",
-   "cle": "2019|Abdelmadjid Tebboune",
-   "vues_wikipedia": 16621,
-   "score": 10.441,
-   "url": "https://fr.wikipedia.org/wiki/Abdelmadjid_Tebboune",
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Abdelmadjid_Tebboune_%282023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "auteur": "State Duma of the Russian Federation",
-    "licence": "CC BY 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Abdelmadjid_Tebboune_(2023)_(cropped).jpg",
     "restrictions": ""
    }
   }
