@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "genere_le": "2026-12-13T19:50:08",
+ "genere_le": "2026-12-13T21:12:10",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 13 décembre\n\n1545 · Début du concile de Trente\n1793 · Les Vendéens sont écrasés par les Républicains à la bataille du Mans (tableau) lors…\n1937 · Les troupes japonaises prennent Nankin, prélude au massacre de deux cent mille…\n1963 · Adoption d'une charte du droit de l'espace par les Nations unies\n2002 · L'Union européenne décide de son élargissement à dix nouveaux pays au 1er mai 2004…\n2024 · En France, François Bayrou est nommé Premier ministre\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1545 : Sarpi, Paolo · Public domain · Wikimedia Commons\n1793 : Tan Khaerr · CC BY-SA 4.0 · Wikimedia\n1963 : azugaldia · CC BY 2.0 · Wikimedia Commons\n2002 : Oguzkaan76 · CC BY-SA 4.0 · Wikimedia Commons\n2024 : Government of Antigua and Barbuda · Public domain · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 13 décembre\n\n1545 · Début du concile de Trente\n1793 · Les Vendéens sont écrasés par les Républicains à la bataille du Mans (tableau) lors…\n1937 · Les troupes japonaises prennent Nankin, prélude au massacre de deux cent mille…\n1963 · Adoption d'une charte du droit de l'espace par les Nations unies\n1981 · L'auteur compositeur interprète Serge Gainsbourg s'offre le manuscrit signé de La…\n2002 · L'Union européenne décide de son élargissement à dix nouveaux pays au 1er mai 2004…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1545 : Sarpi, Paolo · Public domain · Wikimedia Commons\n1793 : Tan Khaerr · CC BY-SA 4.0 · Wikimedia\n1937 : From a variety of images credited above. · CC0 · Wikimedia Commons\n1963 : azugaldia · CC BY 2.0 · Wikimedia Commons\n1981 : Claude TRUONG-NGOC · CC BY-SA 3.0 · Wikimedia Commons\n2002 : Oguzkaan76 · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1545,
@@ -57,7 +57,15 @@
    "vues_wikipedia": 3604,
    "score": 11.614,
    "url": "https://fr.wikipedia.org/wiki/Seconde_guerre_sino-japonaise",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1944_Events_Collage_V_1.0.jpg/1920px-1944_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "From a variety of images credited above.",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:1944_Events_Collage_V_1.0.jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1963,
@@ -78,6 +86,24 @@
    }
   },
   {
+   "annee": 1981,
+   "titre": "L'auteur compositeur interprète Serge Gainsbourg s'offre le manuscrit signé de La…",
+   "resume": "Il accède à la notoriété en tant qu'auteur-compositeur-interprète, abordant de nombreux styles musicaux. Au fil des années, il se crée une image de poète maudit et provocateur, mais pas pour autant en marge du système.",
+   "cle": "1981|Serge Gainsbourg",
+   "vues_wikipedia": 33000,
+   "score": 11.037,
+   "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg/1920px-Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Claude TRUONG-NGOC",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg",
+    "restrictions": ""
+   }
+  },
+  {
    "annee": 2002,
    "titre": "L'Union européenne décide de son élargissement à dix nouveaux pays au 1er mai 2004…",
    "resume": "Le président de la Commission européenne est pour sa part élu par le Parlement sur proposition du Conseil européen. La Cour de justice de l'Union européenne est chargée de veiller à l'application du droit de l'Union européenne.",
@@ -92,24 +118,6 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "Wikimedia Commons",
     "page": "https://commons.wikimedia.org/wiki/File:European_Union_Georgia_Locator_2013_(cropped).png",
-    "restrictions": ""
-   }
-  },
-  {
-   "annee": 2024,
-   "titre": "En France, François Bayrou est nommé Premier ministre",
-   "resume": "Le Premier ministre de la République française, ou plus couramment Premier ministre français, est le chef du gouvernement de la France sous la Cinquième République.",
-   "cle": "2024|Premier ministre français",
-   "vues_wikipedia": 21670,
-   "score": 10.672,
-   "url": "https://fr.wikipedia.org/wiki/Premier_ministre_fran%C3%A7ais",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Office_of_the_Prime_Minister%2C_St._John%27s.jpg/1920px-Office_of_the_Prime_Minister%2C_St._John%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Government of Antigua and Barbuda",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Office_of_the_Prime_Minister,_St._John%27s.jpg",
     "restrictions": ""
    }
   }
