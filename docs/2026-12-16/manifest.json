@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "genere_le": "2026-12-16T15:56:02",
+ "genere_le": "2026-12-16T16:59:16",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 16 décembre\n\n1431 · Au cours de la guerre de Cent Ans, le roi d'Angleterre Henri VI…\n1600 · Mariage royal en secondes noces du roi de France Henri IV, avec Marie de Médicis\n1653 · Début de la dictature d'Oliver Cromwell, nommé lord-protecteur d'Angleterre…\n1758 · Naufrage du Ruby aux Açores; 113 des déportés acadiens et trois membres d'équipage…\n1942 · Déclenchement de l'Opération Saturne pendant la Seconde Guerre mondiale\n1991 · En Asie centrale, indépendance du Kazakhstan vis-à-vis de l'Union soviétique\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1431 : Antonin Subtil · CC BY-SA 4.0 · Wikimedia Commons\n1600 : Didier Descouens · Public domain · Wikimedia Commons\n1758 : Guillaume Baviere from Helsingborg, Sweden · CC BY 2.0 · Wikimedia Commons\n1942 : Rama · CC BY-SA 2.0 · Wikimedia\n1991 : Dmitry A. Mottl · CC BY-SA 3.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 16 décembre\n\n1431 · Au cours de la guerre de Cent Ans, le roi d'Angleterre Henri VI…\n1600 · Mariage royal en secondes noces du roi de France Henri IV, avec Marie de Médicis\n1653 · Début de la dictature d'Oliver Cromwell, nommé lord-protecteur d'Angleterre…\n1758 · Naufrage du Ruby aux Açores; 113 des déportés acadiens et trois membres d'équipage…\n1942 · Déclenchement de l'Opération Saturne pendant la Seconde Guerre mondiale\n1991 · En Asie centrale, indépendance du Kazakhstan vis-à-vis de l'Union soviétique\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1431 : Carlos Delgado · CC BY-SA 3.0 · Wikimedia\n1653 : Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · Wikimedia Commons\n1758 : Guillaume Baviere from Helsingborg, Sweden · CC BY 2.0 · Wikimedia Commons\n1942 : Rama · CC BY-SA 2.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1431,
@@ -22,12 +22,12 @@
    "score": 13.305,
    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cath%C3%A9drale_Notre_Dame%2C_Paris_30_September_2015.jpg/1920px-Cath%C3%A9drale_Notre_Dame%2C_Paris_30_September_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Antonin Subtil",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre_Dame,_Paris_30_September_2015.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cath%C3%A9drale_Notre-Dame_de_Paris_-_12.jpg",
+    "auteur": "Carlos Delgado",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=18462170",
     "restrictions": ""
    }
   },
@@ -39,15 +39,7 @@
    "vues_wikipedia": 34958,
    "score": 11.087,
    "url": "https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Augustins_-_Henri_IV%2C_roi_de_France_et_de_Navarre_-_Jacques_Boulb%C3%A8ne.jpg/1920px-Augustins_-_Henri_IV%2C_roi_de_France_et_de_Navarre_-_Jacques_Boulb%C3%A8ne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Didier Descouens",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Augustins_-_Henri_IV,_roi_de_France_et_de_Navarre_-_Jacques_Boulb%C3%A8ne.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 1653,
@@ -57,7 +49,15 @@
    "vues_wikipedia": 9435,
    "score": 12.45,
    "url": "https://fr.wikipedia.org/wiki/Oliver_Cromwell",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Oliver_Cromwell_statue%2C_Wythenshawe_Park%2C_March_2016_027.jpg/1920px-Oliver_Cromwell_statue%2C_Wythenshawe_Park%2C_March_2016_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Photograph by Mike Peel (www.mikepeel.net).",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_statue,_Wythenshawe_Park,_March_2016_027.jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1758,
@@ -103,15 +103,7 @@
    "vues_wikipedia": 17790,
    "score": 10.5,
    "url": "https://fr.wikipedia.org/wiki/Kazakhstan",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kazakhstan_Altay_2.jpg/1920px-Kazakhstan_Altay_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Dmitry A. Mottl",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_Altay_2.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   }
  ]
 }
