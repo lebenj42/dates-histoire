@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "genere_le": "2026-12-17T11:34:28",
+ "genere_le": "2026-12-17T12:45:28",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 17 décembre\n\n1819 · Formée des actuels Venezuela, Équateur, Panama et Colombie…\n1938 · Le phénomène de fission nucléaire est décrit par Lise Meitner…\n1946 · En France, la Météorologie nationale présente son premier bulletin météo télévisé\n2002 · Accord de paix en république démocratique du Congo, fin de la deuxième guerre du Congo\n2010 · L'auto-immolation de Mohamed Bouazizi déclenche la révolution tunisienne\n2018 · Au Maroc, les corps décapités de deux femmes scandinaves…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1819 : Rolf Süssbrich · CC BY-SA 3.0 · Wikimedia\n1938 : Created by ForrestXYC, photoshopped by Ib · CC BY-SA 4.0 · Wikimedia Commons\n1946 : Celette · CC BY-SA 3.0 · Wikimedia Commons\n2002 : Didier Descouens · Public domain · Wikimedia Commons\n2010 : Antoine Walter · CC BY-SA 2.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 17 décembre\n\n1819 · Formée des actuels Venezuela, Équateur, Panama et Colombie…\n1938 · Le phénomène de fission nucléaire est décrit par Lise Meitner…\n1946 · En France, la Météorologie nationale présente son premier bulletin météo télévisé\n2002 · Accord de paix en république démocratique du Congo, fin de la deuxième guerre du Congo\n2010 · L'auto-immolation de Mohamed Bouazizi déclenche la révolution tunisienne\n2018 · Au Maroc, les corps décapités de deux femmes scandinaves…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1819 : Rolf Süssbrich · CC BY-SA 3.0 · Wikimedia\n1938 : Created by ForrestXYC, photoshopped by Ib · CC BY-SA 4.0 · Wikimedia Commons\n2010 : Antoine Walter · CC BY-SA 2.0 · Wikimedia Commons\n2018 : Rosa Cabecinhas and Alcino Cunha · CC BY-SA 2.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1819,
@@ -57,15 +57,7 @@
    "vues_wikipedia": 2069,
    "score": 11.132,
    "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9o-France",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Si%C3%A8ge-m%C3%A9t%C3%A9o-France%28Paris%29.jpg/1920px-Si%C3%A8ge-m%C3%A9t%C3%A9o-France%28Paris%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Celette",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge-m%C3%A9t%C3%A9o-France(Paris).jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 2002,
@@ -75,15 +67,7 @@
    "vues_wikipedia": 43049,
    "score": 11.268,
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_du_Congo",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%28MHNT%29_Masque_d%27initiation_-_Culture_Yaka_-_R%C3%A9publique_d%C3%A9mocratique_du_Congo.jpg/1920px-%28MHNT%29_Masque_d%27initiation_-_Culture_Yaka_-_R%C3%A9publique_d%C3%A9mocratique_du_Congo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Didier Descouens",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:(MHNT)_Masque_d%27initiation_-_Culture_Yaka_-_R%C3%A9publique_d%C3%A9mocratique_du_Congo.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 2010,
@@ -111,7 +95,15 @@
    "vues_wikipedia": 37850,
    "score": 11.156,
    "url": "https://fr.wikipedia.org/wiki/Maroc",
-   "photo": {}
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "auteur": "Rosa Cabecinhas and Alcino Cunha",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg",
+    "restrictions": ""
+   }
   }
  ]
 }
