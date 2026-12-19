@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "genere_le": "2026-12-19T10:35:02",
+ "genere_le": "2026-12-19T11:47:16",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 19 décembre\n\n1914 · Les Britanniques imposent leur protectorat à l'Égypte\n1916 · La bataille de Verdun s'achève sur un quasi statu quo ante bellum…\n1964 · André Malraux prononce son discours « Entre ici » lors de la panthéonisation de Jean…\n1965 · Réélection de Charles de Gaulle à la présidence de la République française…\n1999 · Après plus de 400 ans d'occupation, le Portugal rétrocède Macao à la Chine\n2013 · Gaia, satellite européen ayant pour mission la constitution d’un catalogue…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1914 : National Museum of American History · Public domain · Wikimedia Commons\n1916 : Bain News Service · Public domain · Wikimedia Commons\n1965 : Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 19 décembre\n\n1914 · Les Britanniques imposent leur protectorat à l'Égypte\n1916 · La bataille de Verdun s'achève sur un quasi statu quo ante bellum…\n1964 · André Malraux prononce son discours « Entre ici » lors de la panthéonisation de Jean…\n1965 · Réélection de Charles de Gaulle à la présidence de la République française…\n2012 · Park Geun-hye est élue présidente de Corée du Sud\n2013 · Gaia, satellite européen ayant pour mission la constitution d’un catalogue…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1914 : National Museum of American History · Public domain · Wikimedia Commons\n1916 : Bain News Service · Public domain · Wikimedia Commons\n1965 : thombo2 · CC BY 2.0 · Flickr\n2013 : mike from New York, NY, US · CC BY-SA 2.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1914,
@@ -68,23 +68,23 @@
    "score": 12.06,
    "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/31_-_Toulouse_-_Square_Charles-de-Gaulle_-_Statue_de_Claude_Nougaro_-_S%C3%A9bastien_Langlo%C3%BFs.jpg/1920px-31_-_Toulouse_-_Square_Charles-de-Gaulle_-_Statue_de_Claude_Nougaro_-_S%C3%A9bastien_Langlo%C3%BFs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Didier Descouens",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:31_-_Toulouse_-_Square_Charles-de-Gaulle_-_Statue_de_Claude_Nougaro_-_S%C3%A9bastien_Langlo%C3%BFs.jpg",
+    "url": "https://live.staticflickr.com/44/179161247_2a3e79fa13_b.jpg",
+    "auteur": "thombo2",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "Flickr",
+    "page": "https://www.flickr.com/photos/17383471@N00/179161247",
     "restrictions": ""
    }
   },
   {
-   "annee": 1999,
-   "titre": "Après plus de 400 ans d'occupation, le Portugal rétrocède Macao à la Chine",
-   "resume": "Fondé en 1143, c'est le plus vieil État-nation d'Europe et ses frontières terrestres internationales, établies au milieu du XIIIe siècle, sont parmi les plus anciennes encore en vigueur en Europe et dans le monde.",
-   "cle": "1999|Portugal",
-   "vues_wikipedia": 24149,
-   "score": 10.766,
-   "url": "https://fr.wikipedia.org/wiki/Portugal",
+   "annee": 2012,
+   "titre": "Park Geun-hye est élue présidente de Corée du Sud",
+   "resume": "La Corée du Sud (en coréen: 한국; hanja: 韓國; RR: Hanguk ), officiellement la république de Corée (en coréen: 대한민국; hanja: 大韓民國; RR: Daehan Minguk ), est un État souverain d'Asie de l'Est.",
+   "cle": "2012|Corée du Sud",
+   "vues_wikipedia": 18531,
+   "score": 10.536,
+   "url": "https://fr.wikipedia.org/wiki/Cor%C3%A9e_du_Sud",
    "photo": {}
   },
   {
@@ -95,7 +95,15 @@
    "vues_wikipedia": 1642,
    "score": 10.931,
    "url": "https://fr.wikipedia.org/wiki/Centre_spatial_guyanais",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Centre_Spatial_Guyanais_%2846886212831%29.jpg/1920px-Centre_Spatial_Guyanais_%2846886212831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "mike from New York, NY, US",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_Spatial_Guyanais_(46886212831).jpg",
+    "restrictions": ""
+   }
   }
  ]
 }
