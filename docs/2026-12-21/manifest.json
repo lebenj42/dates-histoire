@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-21",
+ "genere_le": "2026-12-21T12:48:12",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "legende": "CE JOUR DANS L'HISTOIRE — 21 décembre\n\n1163 · Raz-de-marée de la Saint-Thomas en Hollande, alors dans le Saint-Empire romain…\n1835 · Le HMS Beagle navigue dans Bay of Isles, en Nouvelle-Zélande\n1851 · En France, plébiscite, accordant au président élu sortant, de la deuxième République…\n1861 · Le président américain Abraham Lincoln crée la Medal of Honor\n1903 · En France, le premier prix Goncourt littéraire est décerné\n1972 · À Berlin, signature du traité fondamental par lequel l'Allemagne de l'Ouest et la…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1972 : Diego Delso · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "evenements": [
+  {
+   "annee": 1163,
+   "titre": "Raz-de-marée de la Saint-Thomas en Hollande, alors dans le Saint-Empire romain…",
+   "resume": "Le Saint-Empire romain germanique, selon la terminologie francophone usuelle, est un État d'Europe ayant existé de 962 (couronnement d'Otton Ier) à 1806 (abdication de François II).",
+   "cle": "1163|Saint-Empire romain germanique",
+   "vues_wikipedia": 19303,
+   "score": 13.071,
+   "url": "https://fr.wikipedia.org/wiki/Saint-Empire_romain_germanique",
+   "photo": {}
+  },
+  {
+   "annee": 1835,
+   "titre": "Le HMS Beagle navigue dans Bay of Isles, en Nouvelle-Zélande",
+   "resume": "La Nouvelle-Zélande (en anglais: New Zealand; en maori: Aotearoa) est un pays insulaire d'Océanie situé dans l'Est de la mer de Tasman.",
+   "cle": "1835|Nouvelle-Zélande",
+   "vues_wikipedia": 22582,
+   "score": 10.708,
+   "url": "https://fr.wikipedia.org/wiki/Nouvelle-Z%C3%A9lande",
+   "photo": {}
+  },
+  {
+   "annee": 1851,
+   "titre": "En France, plébiscite, accordant au président élu sortant, de la deuxième République…",
+   "resume": "Son coup d'État du 2 décembre 1851 lui permet un an plus tard de restaurer l'Empire en devenant Empereur des Français, mettant ainsi fin à la Deuxième République. Le 4 septembre 1870, la Troisième République est proclamée.",
+   "cle": "1851|Napoléon III",
+   "vues_wikipedia": 43176,
+   "score": 11.271,
+   "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III",
+   "photo": {}
+  },
+  {
+   "annee": 1861,
+   "titre": "Le président américain Abraham Lincoln crée la Medal of Honor",
+   "resume": "Il est le 16e président des États-Unis, en fonction du 4 mars 1861 jusqu'à sa mort, et le premier issu du Parti républicain. Lâché par les États du Sud, il remporte la majorité des États du Nord et est élu président.",
+   "cle": "1861|Abraham Lincoln",
+   "vues_wikipedia": 17791,
+   "score": 10.5,
+   "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
+   "photo": {}
+  },
+  {
+   "annee": 1903,
+   "titre": "En France, le premier prix Goncourt littéraire est décerné",
+   "resume": "La « Société littéraire des Goncourt », dite « Académie Goncourt », est officiellement fondée en 1903, et le premier prix Goncourt décerné le 21 décembre 1903. Il s'agit du plus ancien et du plus prestigieux prix littéraire français.",
+   "cle": "1903|Prix Goncourt",
+   "vues_wikipedia": 21728,
+   "score": 10.674,
+   "url": "https://fr.wikipedia.org/wiki/Prix_Goncourt",
+   "photo": {}
+  },
+  {
+   "annee": 1972,
+   "titre": "À Berlin, signature du traité fondamental par lequel l'Allemagne de l'Ouest et la…",
+   "resume": "Cet événement intervient après la fondation de la République fédérale d’Allemagne précédée par la trizone des puissances occupantes occidentales. Berlin-Est, le secteur soviétique de la ville, était la capitale de la RDA.",
+   "cle": "1972|République démocratique allemande",
+   "vues_wikipedia": 12314,
+   "score": 12.681,
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_allemande",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fernsehturm%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_40-42_HDR.jpg/1920px-Fernsehturm%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_40-42_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Fernsehturm,_Berl%C3%ADn,_Alemania,_2016-04-22,_DD_40-42_HDR.jpg",
+    "restrictions": ""
+   }
+  }
+ ]
+}
