@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "genere_le": "2026-12-21T12:48:12",
+ "genere_le": "2026-12-21T14:45:14",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 21 décembre\n\n1163 · Raz-de-marée de la Saint-Thomas en Hollande, alors dans le Saint-Empire romain…\n1835 · Le HMS Beagle navigue dans Bay of Isles, en Nouvelle-Zélande\n1851 · En France, plébiscite, accordant au président élu sortant, de la deuxième République…\n1861 · Le président américain Abraham Lincoln crée la Medal of Honor\n1903 · En France, le premier prix Goncourt littéraire est décerné\n1972 · À Berlin, signature du traité fondamental par lequel l'Allemagne de l'Ouest et la…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1972 : Diego Delso · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 21 décembre\n\n1163 · Raz-de-marée de la Saint-Thomas en Hollande, alors dans le Saint-Empire romain…\n1835 · Le HMS Beagle navigue dans Bay of Isles, en Nouvelle-Zélande\n1851 · En France, plébiscite, accordant au président élu sortant, de la deuxième République…\n1861 · Le président américain Abraham Lincoln crée la Medal of Honor\n1903 · En France, le premier prix Goncourt littéraire est décerné\n1972 · À Berlin, signature du traité fondamental par lequel l'Allemagne de l'Ouest et la…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1835 : Domaine du Rayol · CC BY-SA 4.0 · Wikimedia Commons\n1851 : Mayer &amp; Peirson, France · Public domain · Wikimedia Commons\n1903 : Agence Rol · Public domain · Wikimedia Commons\n1972 : Polymagou · CC BY-SA 4.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1163,
@@ -31,7 +31,15 @@
    "vues_wikipedia": 22582,
    "score": 10.708,
    "url": "https://fr.wikipedia.org/wiki/Nouvelle-Z%C3%A9lande",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jardin_de_Nouvelle-Z%C3%A9lande_-_Domaine_du_Rayol.jpg/1920px-Jardin_de_Nouvelle-Z%C3%A9lande_-_Domaine_du_Rayol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Domaine du Rayol",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_de_Nouvelle-Z%C3%A9lande_-_Domaine_du_Rayol.jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1851,
@@ -41,7 +49,15 @@
    "vues_wikipedia": 43176,
    "score": 11.271,
    "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III",
-   "photo": {}
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Napoleon_III_by_Mayer_%26_Pierson_c1860_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "auteur": "Mayer &amp; Peirson, France",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoleon_III_by_Mayer_%26_Pierson_c1860_(cropped).png",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1861,
@@ -61,7 +77,15 @@
    "vues_wikipedia": 21728,
    "score": 10.674,
    "url": "https://fr.wikipedia.org/wiki/Prix_Goncourt",
-   "photo": {}
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Maurice_Constantin-Weyer_laur%C3%A9at_du_prix_Goncourt_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "auteur": "Agence Rol",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Maurice_Constantin-Weyer_laur%C3%A9at_du_prix_Goncourt_1928.jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1972,
@@ -72,12 +96,12 @@
    "score": 12.681,
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_allemande",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fernsehturm%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_40-42_HDR.jpg/1920px-Fernsehturm%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_40-42_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Diego Delso",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/24_rue_Marbeau%2C_Paris_16e_4.jpg",
+    "auteur": "Polymagou",
     "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Fernsehturm,_Berl%C3%ADn,_Alemania,_2016-04-22,_DD_40-42_HDR.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=125889257",
     "restrictions": ""
    }
   }
