@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-22",
+ "genere_le": "2026-12-22T12:31:16",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "legende": "CE JOUR DANS L'HISTOIRE — 22 décembre\n\n69 · À Rome, l'empereur Vitellius est assassiné sur l'escalier des Gémonies\n1666 · À Paris, séance inaugurale de l'Académie royale des sciences\n1974 · Le référendum d'indépendance des Comores se solde par la victoire du « oui »…\n1989 · En Roumanie, démission du président Nicolae Ceaușescu, à la suite d'une révolution\n2012 · Le pape Benoît XVI gracie son majordome, Paolo Gabriele…\n2016 · Au cours de la guerre civile syrienne et après quatre ans de combats…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1666 : Yann Caradec from Paris, France · CC BY-SA 2.0 · Wikimedia Commons\n1989 : Clément Bucco-Lechat · CC BY-SA 3.0 · Wikimedia\n2016 : Tan Khaerr · CC BY-SA 4.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "evenements": [
+  {
+   "annee": 69,
+   "titre": "À Rome, l'empereur Vitellius est assassiné sur l'escalier des Gémonies",
+   "resume": "L'escalier des Gémonies (en latin scalae Gemoniae) est un ancien escalier, dans la Rome impériale, où les corps des suppliciés étaient exposés publiquement avant d’être jetés dans le Tibre.",
+   "cle": "69|Escalier des Gémonies",
+   "vues_wikipedia": 443,
+   "score": 9.295,
+   "url": "https://fr.wikipedia.org/wiki/Escalier_des_G%C3%A9monies",
+   "photo": {}
+  },
+  {
+   "annee": 1666,
+   "titre": "À Paris, séance inaugurale de l'Académie royale des sciences",
+   "resume": "L’Académie des sciences, nommée l'Académie royale des sciences lors de sa création en 1666, est l'une des cinq académies regroupées au sein de l'Institut de France. L'Académie des sciences est composée de 305 membres en novembre 2025.",
+   "cle": "1666|Académie des sciences (France)",
+   "vues_wikipedia": 2530,
+   "score": 11.307,
+   "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_des_sciences_(France)",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1920px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Yann Caradec from Paris, France",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1974,
+   "titre": "Le référendum d'indépendance des Comores se solde par la victoire du « oui »…",
+   "resume": "La consultation du 22 décembre 1974 se déroule dans le territoire des Comores afin de permettre aux habitants de choisir entre l'indépendance de leur archipel ou son maintien dans la République française.",
+   "cle": "1974|Consultation du 22 décembre 1974 sur l'indépendance du territoire des Comores",
+   "vues_wikipedia": 186,
+   "score": 9.044,
+   "url": "https://fr.wikipedia.org/wiki/Consultation_du_22_d%C3%A9cembre_1974_sur_l'ind%C3%A9pendance_du_territoire_des_Comores",
+   "photo": {}
+  },
+  {
+   "annee": 1989,
+   "titre": "En Roumanie, démission du président Nicolae Ceaușescu, à la suite d'une révolution",
+   "resume": "La Roumanie a comme pays frontaliers la Hongrie, l'Ukraine, la Moldavie, la Bulgarie et la Serbie.",
+   "cle": "1989|Roumanie",
+   "vues_wikipedia": 15888,
+   "score": 10.402,
+   "url": "https://fr.wikipedia.org/wiki/Roumanie",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Alg%C3%A9rie-Roumanie_-_20140604_-_Costel_Pantilimon.jpg",
+    "auteur": "Clément Bucco-Lechat",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=33272912",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 2012,
+   "titre": "Le pape Benoît XVI gracie son majordome, Paolo Gabriele…",
+   "resume": "En qualité d'évêque de Rome, il est le 265e pape de l'Église catholique ainsi que le chef d'État du Vatican jusqu’à sa renonciation le 28 février 2013. Le cardinal Ratzinger est élu au conclave de 2005 pour lui succéder.",
+   "cle": "2012|Benoît XVI",
+   "vues_wikipedia": 42277,
+   "score": 11.252,
+   "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_XVI",
+   "photo": {}
+  },
+  {
+   "annee": 2016,
+   "titre": "Au cours de la guerre civile syrienne et après quatre ans de combats…",
+   "resume": "La guerre civile syrienne, aussi appelée révolution syrienne, est un conflit armé qui a lieu de 2011 à 2024 en Syrie.",
+   "cle": "2016|Guerre civile syrienne",
+   "vues_wikipedia": 6348,
+   "score": 12.105,
+   "url": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Guerre_civile_syrienne_Mars_2013.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "auteur": "Tan Khaerr",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57162185",
+    "restrictions": ""
+   }
+  }
+ ]
+}
