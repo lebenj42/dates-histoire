@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "genere_le": "2026-12-23T12:06:09",
+ "genere_le": "2026-12-23T13:28:54",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -16,7 +16,7 @@
   {
    "annee": 562,
    "titre": "À Constantinople, consécration de la nouvelle basilique Sainte-Sophie",
-   "resume": "Sainte-Sophie (du grec Ἁγία Σοφία, Hagía Sophía, litt. Après la prise de Constantinople par les armées ottomanes en 1453, elle est convertie en mosquée sous le sultan Mehmet II, statut qu'elle conserve jusqu'à la fin de l'Empire ottoman.",
+   "resume": "Sainte-Sophie est une ancienne basilique byzantine devenue mosquée, située à Istanbul, dans l'ancienne Constantinople, sur le côté ouest du Bosphore.",
    "cle": "562|Sainte-Sophie (Constantinople)",
    "vues_wikipedia": 17962,
    "score": 12.509,
@@ -26,7 +26,7 @@
   {
    "annee": 1588,
    "titre": "En France, au château de Blois, le rival du roi Henri III, le duc Henri Ier de Guise…",
-   "resume": "À l'âge de 21 ans, il se porte candidat pour le trône de la nouvelle république des Deux Nations et est élu. En devenant roi de France, Henri III hérite d'un royaume divisé où son autorité n'est que partiellement reconnue.",
+   "resume": "Il est le dernier monarque de la dynastie des Valois et le premier roi Capétien mort assassiné.",
    "cle": "1588|Henri III (roi de France)",
    "vues_wikipedia": 19853,
    "score": 13.096,
@@ -54,7 +54,7 @@
   {
    "annee": 1793,
    "titre": "Près de Nantes, lors de la guerre de Vendée, les Républicains anéantissent l'armée…",
-   "resume": "L'Armée catholique et royale est le nom de l'armée insurgée vendéenne pendant la guerre de Vendée. Les « Vendéens » étaient distincts des chouans, insurgés royalistes actifs quant à eux au nord de la Loire.",
+   "resume": "L'Armée catholique et royale est le nom de l'armée insurgée vendéenne pendant la guerre de Vendée.",
    "cle": "1793|Armée catholique et royale (Vendée)",
    "vues_wikipedia": 1528,
    "score": 10.869,
@@ -72,25 +72,25 @@
   {
    "annee": 1913,
    "titre": "Création de la Réserve fédérale des États-Unis",
-   "resume": "La Réserve fédérale (officiellement en anglais: Federal Reserve System, souvent raccourci en Federal Reserve), communément désignée par l'abréviation Fed, est la banque centrale des États-Unis.",
+   "resume": "La Réserve fédérale, communément désignée par l'abréviation Fed, est la banque centrale des États-Unis.",
    "cle": "1913|Réserve fédérale des États-Unis",
    "vues_wikipedia": 2656,
    "score": 11.349,
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_f%C3%A9d%C3%A9rale_des_%C3%89tats-Unis",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ASSA_2026_-_Anil_Kashyap%2C_Athanasios_Orphanides%2C_Loretta_Mester%2C_Janet_Yellen%2C_David_Romer_06.jpg/1920px-ASSA_2026_-_Anil_Kashyap%2C_Athanasios_Orphanides%2C_Loretta_Mester%2C_Janet_Yellen%2C_David_Romer_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ASSA_2026_-_Anil_Kashyap%2C_Athanasios_Orphanides%2C_Loretta_Mester_02.jpg/1920px-ASSA_2026_-_Anil_Kashyap%2C_Athanasios_Orphanides%2C_Loretta_Mester_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "auteur": "Xuthoria",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:ASSA_2026_-_Anil_Kashyap,_Athanasios_Orphanides,_Loretta_Mester,_Janet_Yellen,_David_Romer_06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ASSA_2026_-_Anil_Kashyap,_Athanasios_Orphanides,_Loretta_Mester_02.jpg",
     "restrictions": ""
    }
   },
   {
    "annee": 2025,
    "titre": "Les États-Unis interdisent de séjour Thierry Breton et quatre autres supposées «…",
-   "resume": "Il est également président de l'Association nationale de la recherche et de la technologie (ANRT) et membre élu de l'Académie des technologies.",
+   "resume": "Thierry Breton, né le 15 janvier 1955 à Paris, est un dirigeant d'entreprises, administrateur de sociétés, homme politique et écrivain français.",
    "cle": "2025|Thierry Breton",
    "vues_wikipedia": 38203,
    "score": 10.664,
