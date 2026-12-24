@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "genere_le": "2026-12-24T12:14:16",
+ "genere_le": "2026-12-24T13:33:16",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 24 décembre\n\n1588 · En France, au château de Blois, le cardinal de Guise Louis de Lorraine est assassiné…\n1770 · Louis XV de France renvoie son ministre Choiseul\n1800 · À Paris, attentat de la rue Saint-Nicaise contre le Premier consul…\n1881 · La signature du « traité de l'amitié » entre le chef téké Ngaliema Insi et…\n1979 · En Guyane, la première fusée Ariane décolle du Centre spatial guyanais\n2008 · Début des massacres de Noël, en république démocratique du Congo\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1588 : Paul Delaroche · Public domain · Wikimedia Commons\n1770 : Jean-Martial Frédou / After Louis-Michel van Loo · Public domain · Wikimedia Commons\n1800 : Unknown engraver · Public domain · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 24 décembre\n\n1588 · En France, au château de Blois, le cardinal de Guise Louis de Lorraine est assassiné…\n1770 · Louis XV de France renvoie son ministre Choiseul\n1800 · À Paris, attentat de la rue Saint-Nicaise contre le Premier consul…\n1881 · La signature du « traité de l'amitié » entre le chef téké Ngaliema Insi et…\n1979 · En Guyane, la première fusée Ariane décolle du Centre spatial guyanais\n2008 · Début des massacres de Noël, en république démocratique du Congo\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1588 : Paul Delaroche · Public domain · Wikimedia Commons\n1770 : Jean-Martial Frédou / After Louis-Michel van Loo · Public domain · Wikimedia Commons\n1800 : Auguste, Henri (18–03–1759 - en 1816), graveur en médailles  · CC0 · Wikimedia Commons\n1881 : Fæ · CC BY 2.0 · Flickr\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1588,
@@ -58,12 +58,12 @@
    "score": 11.225,
    "url": "https://fr.wikipedia.org/wiki/Attentat_de_la_rue_Saint-Nicaise",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/PlotRueSaint-Nicaise.jpg/1920px-PlotRueSaint-Nicaise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Unknown engraver",
-    "licence": "Public domain",
-    "licence_url": "",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Attentat_de_la_rue_Saint-Nicaise%2C_3_niv%C3%B4se_an_IX_%2824_d%C3%A9cembre_1800%29%2C_ND1132.jpg/1920px-Attentat_de_la_rue_Saint-Nicaise%2C_3_niv%C3%B4se_an_IX_%2824_d%C3%A9cembre_1800%29%2C_ND1132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Auguste, Henri (18–03–1759 - en 1816), graveur en médailles ",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:PlotRueSaint-Nicaise.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Attentat_de_la_rue_Saint-Nicaise,_3_niv%C3%B4se_an_IX_(24_d%C3%A9cembre_1800),_ND1132.jpg",
     "restrictions": ""
    }
   },
@@ -75,7 +75,15 @@
    "vues_wikipedia": 1683,
    "score": 10.953,
    "url": "https://fr.wikipedia.org/wiki/Henry_Morton_Stanley",
-   "photo": {}
+   "photo": {
+    "url": "https://live.staticflickr.com/8581/16436167927_66d126d859_b.jpg",
+    "auteur": "Fæ",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "Flickr",
+    "page": "https://www.flickr.com/photos/50398299@N08/16436167927",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1979,
