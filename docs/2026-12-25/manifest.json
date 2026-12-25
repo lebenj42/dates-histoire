@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "genere_le": "2026-12-25T12:02:04",
+ "genere_le": "2026-12-25T13:27:16",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 25 décembre\n\n800 · À Rome, Charlemagne est couronné empereur par le pape Léon III (miniature)\n1559 · Jean Ange de Médicis est élu pape sous le nom de Pie IV\n1745 · La signature du traité de Dresde par Frédéric II et Marie-Thérèse d'Autriche met fin…\n1758 · Comme prévu par l'astronome britannique Edmond Halley…\n1941 · Hong Kong se rend aux forces japonaises (Seconde Guerre mondiale)\n1991 · Dissolution de l'Union des républiques socialistes soviétiques\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n800 : Dragovit · CC BY-SA 4.0 · Wikimedia\n1745 : Martin van Meytens · CC BY-SA 3.0 · Wikimedia\n1758 : NASA/W. Liller · Public domain · Wikimedia Commons\n1941 : Rama · CC BY-SA 2.0 · Wikimedia\n1991 : Girard et Barrère (Paris). Auteur du texte · Public domain · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 25 décembre\n\n800 · À Rome, Charlemagne est couronné empereur par le pape Léon III (miniature)\n1066 · Couronnement du Normand Guillaume le Conquérant et de son épouse Mathilde de Flandre…\n1745 · La signature du traité de Dresde par Frédéric II et Marie-Thérèse d'Autriche met fin…\n1758 · Comme prévu par l'astronome britannique Edmond Halley…\n1941 · Hong Kong se rend aux forces japonaises (Seconde Guerre mondiale)\n1991 · Dissolution de l'Union des républiques socialistes soviétiques\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n800 : Dragovit · CC BY-SA 4.0 · Wikimedia\n1066 : Roi.dagobert · CC BY-SA 3.0 · Wikimedia\n1745 : Martin van Meytens · CC BY-SA 3.0 · Wikimedia\n1758 : NASA/W. Liller · Public domain · Wikimedia Commons\n1941 : Rama · CC BY-SA 2.0 · Wikimedia\n1991 : Girard et Barrère (Paris). Auteur du texte · Public domain · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 800,
@@ -32,14 +32,22 @@
    }
   },
   {
-   "annee": 1559,
-   "titre": "Jean Ange de Médicis est élu pape sous le nom de Pie IV",
-   "resume": "Un pape est élu par le collège des cardinaux, réunis en conclave après la mort ou la renonciation de son prédécesseur.",
-   "cle": "1559|Pape",
-   "vues_wikipedia": 41838,
-   "score": 11.243,
-   "url": "https://fr.wikipedia.org/wiki/Pape",
-   "photo": {}
+   "annee": 1066,
+   "titre": "Couronnement du Normand Guillaume le Conquérant et de son épouse Mathilde de Flandre…",
+   "resume": "Il épouse Mathilde de Flandre vers 1050. À la mort sans enfant du roi d'Angleterre Édouard le Confesseur, une crise de succession éclate et, après sa victoire à la bataille d'Hastings (1066), il s'empare de la couronne d'Angleterre.",
+   "cle": "1066|Guillaume le Conquérant",
+   "vues_wikipedia": 30469,
+   "score": 10.968,
+   "url": "https://fr.wikipedia.org/wiki/Guillaume_le_Conqu%C3%A9rant",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Falaise_place_Guillaume-le-Conqu%C3%A9rant.JPG",
+    "auteur": "Roi.dagobert",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=27331829",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1745,
