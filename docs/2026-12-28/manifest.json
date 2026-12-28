@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "genere_le": "2026-12-28T14:02:06",
+ "genere_le": "2026-12-28T16:02:08",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,30 +11,22 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 28 décembre\n\n1612 · En Italie, Galilée observe Neptune mais la prend pour une étoile fixe\n1885 · Dans le Raj britannique, le Congrès national indien est fondé à Bombay\n1895 · Le physicien allemand Wilhelm Röntgen publie un article détaillant la découverte d'un…\n1908 · En Italie, les rivages du détroit de Messine sont dévastés par un séisme suivi d'un…\n1962 · Au Congo Kinshasa, tirs nourris entre Casques bleus de l'ONU et rebelles du Katanga\n1967 · L'adoption de la loi Neuwirth légalise la contraception en France\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1612 : Romainbehar · CC0 · Wikimedia Commons\n1885 : Unknown authorUnknown author · Public domain · Wikimedia Commons\n1967 : GiftedLydia · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 28 décembre\n\n1612 · En Italie, Galilée observe Neptune mais la prend pour une étoile fixe\n1885 · Dans le Raj britannique, le Congrès national indien est fondé à Bombay\n1895 · Le physicien allemand Wilhelm Röntgen publie un article détaillant la découverte d'un…\n1908 · En Italie, les rivages du détroit de Messine sont dévastés par un séisme suivi d'un…\n1962 · Au Congo Kinshasa, tirs nourris entre Casques bleus de l'ONU et rebelles du Katanga\n1967 · L'adoption de la loi Neuwirth légalise la contraception en France\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1885 : Unknown authorUnknown author · Public domain · Wikimedia Commons\n1967 : GiftedLydia · CC BY-SA 4.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1612,
    "titre": "En Italie, Galilée observe Neptune mais la prend pour une étoile fixe",
-   "resume": "Rétrospectivement, on sait que Neptune avait été observée antérieurement par plusieurs astronomes parmi lesquels Galilée (dès 1612), Michel Lalande et John Herschel, mais ces derniers n'avaient pas détecté sa nature planétaire.",
+   "resume": "Longtemps objet de débats quant à sa paternité, elle est aujourd'hui attribuée sans conteste à l'astronome français Urbain Le Verrier, qui a prédit mathématiquement l'existence et la position de la planète.",
    "cle": "1612|Découverte de Neptune",
    "vues_wikipedia": 426,
    "score": 9.761,
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9couverte_de_Neptune",
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_5e_-_Mus%C3%A9e_Lugdunum_-_Statue_en_bronze_de_Neptune%2C_d%C3%A9couverte_dans_le_lit_du_Rh%C3%B4ne_%C3%A0_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "auteur": "Romainbehar",
-    "licence": "CC0",
-    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Mus%C3%A9e_Lugdunum_-_Statue_en_bronze_de_Neptune,_d%C3%A9couverte_dans_le_lit_du_Rh%C3%B4ne_%C3%A0_Lyon.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 1885,
    "titre": "Dans le Raj britannique, le Congrès national indien est fondé à Bombay",
-   "resume": "Le Congrès national indien (en hindi: भारतीय राष्ट्रीय कांग्रेस; en anglais: Indian National Congress ou INC) est l'un des principaux partis politiques d'Inde. Le Congrès a été fondé en 1885, pendant le Raj britannique.",
+   "resume": "Le Congrès national indien est l'un des principaux partis politiques d'Inde.",
    "cle": "1885|Congrès national indien",
    "vues_wikipedia": 850,
    "score": 9.86,
@@ -62,7 +54,7 @@
   {
    "annee": 1908,
    "titre": "En Italie, les rivages du détroit de Messine sont dévastés par un séisme suivi d'un…",
-   "resume": "Le détroit de Messine (italien: Stretto di Messina; sicilien: Strittu di Missina) est un détroit situé en mer Ionienne qui sépare la péninsule italienne de l'île de Sicile (au niveau du cap Peloro).",
+   "resume": "Le détroit de Messine est un détroit situé en mer Ionienne qui sépare la péninsule italienne de l'île de Sicile.",
    "cle": "1908|Détroit de Messine",
    "vues_wikipedia": 1951,
    "score": 11.081,
@@ -72,7 +64,7 @@
   {
    "annee": 1962,
    "titre": "Au Congo Kinshasa, tirs nourris entre Casques bleus de l'ONU et rebelles du Katanga",
-   "resume": "Il s'étend de l'océan Atlantique au plateau de l'Est et correspond à la majeure partie du bassin du fleuve Congo.",
+   "resume": "La république démocratique du Congo, aussi appelée plus simplement RDC, RD Congo, Congo ou de manière informelle Congo-Kinshasa, et anciennement Zaïre, est un pays d'Afrique centrale.",
    "cle": "1962|République démocratique du Congo",
    "vues_wikipedia": 43049,
    "score": 11.268,
@@ -82,7 +74,7 @@
   {
    "annee": 1967,
    "titre": "L'adoption de la loi Neuwirth légalise la contraception en France",
-   "resume": "Il existe plusieurs méthodes de contraception, d'action locale ou générale, à l'efficacité et aux contraintes variables.",
+   "resume": "Elle est définie par l'Organisation mondiale de la santé comme étant « l'utilisation d’agents, de dispositifs, de méthodes ou de procédures pour diminuer la probabilité de fécondation ou l’éviter ».",
    "cle": "1967|Contraception",
    "vues_wikipedia": 938,
    "score": 10.445,
