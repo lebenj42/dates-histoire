@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "genere_le": "2026-12-29T13:26:05",
+ "genere_le": "2026-12-29T14:50:33",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 29 décembre\n\n1170 · L'archevêque Thomas Becket (vitrail) est assassiné dans la cathédrale de Canterbury…\n1503 · L'Espagne achève la conquête du royaume de Naples à la bataille du Garigliano\n1721 · Dans l'Océan indien, occupation et « baptême » de l'\"Île-de-France\" (future Île…\n1890 · L'armée américaine tue entre 150 et 300 Amérindiens miniconjous et hunkpapas lors du…\n1920 · Naissance du Parti communiste français\n2024 · Lors du vol Jeju Air 2216, un avion de la compagnie Jeju Air fait une sortie de piste…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1721 : Laurent Bélanger · CC BY-SA 3.0 · Wikimedia\n1890 : Bertrand SOUBEYRAND · CC BY-SA 4.0 · Wikimedia\n1920 : William Jexpire · CC BY-SA 4.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 29 décembre\n\n1170 · L'archevêque Thomas Becket (vitrail) est assassiné dans la cathédrale de Canterbury…\n1503 · L'Espagne achève la conquête du royaume de Naples à la bataille du Garigliano\n1721 · Dans l'Océan indien, occupation et « baptême » de l'\"Île-de-France\" (future Île…\n1890 · L'armée américaine tue entre 150 et 300 Amérindiens miniconjous et hunkpapas lors du…\n1920 · Naissance du Parti communiste français\n1962 · Les casques bleus se déploient dans Elisabethville…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1503 : Du Pinet, Antoine (1510?-15..). Cartographe Apian, Philip (1 · Public domain · Wikimedia Commons\n1721 : Laurent Bélanger · CC BY-SA 3.0 · Wikimedia\n1890 : Trager and Kuhn · Public domain · Wikimedia Commons\n1920 : William Jexpire · CC BY-SA 4.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1170,
@@ -31,7 +31,15 @@
    "vues_wikipedia": 2020,
    "score": 11.111,
    "url": "https://fr.wikipedia.org/wiki/Royaume_de_Naples",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Carte_du_Royaume_de_Naples_%281564%29.jpg/1920px-Carte_du_Royaume_de_Naples_%281564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Du Pinet, Antoine (1510?-15..). Cartographe Apian, Philip (1",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Carte_du_Royaume_de_Naples_(1564).jpg",
+    "restrictions": ""
+   }
   },
   {
    "annee": 1721,
@@ -60,12 +68,12 @@
    "score": 10.965,
    "url": "https://fr.wikipedia.org/wiki/Massacre_de_Wounded_Knee",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Affichette_en_fran%C3%A7ais_pour_le_souvenir_du_massacre_de_Wounded_knee.jpg",
-    "auteur": "Bertrand SOUBEYRAND",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "Wikimedia",
-    "page": "https://commons.wikimedia.org/w/index.php?curid=111723836",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Battle_of_Wounded_Knee_14867u.jpg/1920px-Battle_of_Wounded_Knee_14867u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Trager and Kuhn",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Wounded_Knee_14867u.jpg",
     "restrictions": ""
    }
   },
@@ -88,13 +96,13 @@
    }
   },
   {
-   "annee": 2024,
-   "titre": "Lors du vol Jeju Air 2216, un avion de la compagnie Jeju Air fait une sortie de piste…",
-   "resume": "La Corée du Sud, officiellement la république de Corée, est un État souverain d'Asie de l'Est.",
-   "cle": "2024|Corée du Sud",
-   "vues_wikipedia": 18531,
-   "score": 10.536,
-   "url": "https://fr.wikipedia.org/wiki/Cor%C3%A9e_du_Sud",
+   "annee": 1962,
+   "titre": "Les casques bleus se déploient dans Elisabethville…",
+   "resume": "La crise commence presque immédiatement après l'indépendance du pays et prend fin avec l'accession à la présidence de Mobutu.",
+   "cle": "1962|Crise congolaise",
+   "vues_wikipedia": 1040,
+   "score": 10.535,
+   "url": "https://fr.wikipedia.org/wiki/Crise_congolaise",
    "photo": {}
   }
  ]
