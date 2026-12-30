@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-30",
+ "genere_le": "2026-12-30T12:42:15",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "legende": "CE JOUR DANS L'HISTOIRE — 30 décembre\n\n533 · Le Code Justinien acquiert force de loi dans tout l'Empire romain d'Orient\n1920 · Scission de la SFIO au congrès de Tours et fondation de ce qui deviendra le Parti…\n1924 · Edwin Hubble, astrophysicien américain, affirme l'existence d'autres galaxies que la…\n1972 · L'arrêt des bombardements sur le Viêt Nam est décidé par le président des États-Unis…\n1975 · Naissance de la république démocratique de Madagascar\n2006 · Saddam Hussein, ancien dictateur de l'Irak condamné à mort pour le massacre de 148…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n533 : Yale Law Library · CC BY 2.0 · Wikimedia Commons\n1920 : William Jexpire · CC BY-SA 4.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "evenements": [
+  {
+   "annee": 533,
+   "titre": "Le Code Justinien acquiert force de loi dans tout l'Empire romain d'Orient",
+   "resume": "Le premier volet du corpus date de 528, la seconde version de 533. L'empereur byzantin Justinien souhaitait disposer d'un corpus de droit utile à son empire et fidèle à la tradition romaine.",
+   "cle": "533|Corpus juris civilis",
+   "vues_wikipedia": 780,
+   "score": 10.285,
+   "url": "https://fr.wikipedia.org/wiki/Corpus_juris_civilis",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1920px-Corpus_juris_civilis_%281663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Yale Law Library",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1920,
+   "titre": "Scission de la SFIO au congrès de Tours et fondation de ce qui deviendra le Parti…",
+   "resume": "Le Parti communiste français (PCF) est un parti politique français fondé en 1920. Le parti devient en 1921 le Parti communiste - SFIC, abrégé en PC-SFIC, puis le PCF en 1943 après la dissolution de l'Internationale communiste.",
+   "cle": "1920|Parti communiste français",
+   "vues_wikipedia": 28002,
+   "score": 13.394,
+   "url": "https://fr.wikipedia.org/wiki/Parti_communiste_fran%C3%A7ais",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Comit%C3%A9_central_du_Parti_Communiste_Fran%C3%A7ais.jpg",
+    "auteur": "William Jexpire",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=106654265",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1924,
+   "titre": "Edwin Hubble, astrophysicien américain, affirme l'existence d'autres galaxies que la…",
+   "resume": "Il a permis d'améliorer la compréhension de la nature de l'Univers en démontrant l'existence d'autres galaxies en dehors de notre Voie lactée.",
+   "cle": "1924|Edwin Hubble",
+   "vues_wikipedia": 843,
+   "score": 10.353,
+   "url": "https://fr.wikipedia.org/wiki/Edwin_Hubble",
+   "photo": {}
+  },
+  {
+   "annee": 1972,
+   "titre": "L'arrêt des bombardements sur le Viêt Nam est décidé par le président des États-Unis…",
+   "resume": "Lors des élections de 1946, il est élu représentant des États-Unis pour le 12e district de Californie, battant le sortant démocrate Jerry Voorhis. Il est élu vice-président des États-Unis sur le ticket républicain mené par Dwight D.",
+   "cle": "1972|Richard Nixon",
+   "vues_wikipedia": 17902,
+   "score": 10.506,
+   "url": "https://fr.wikipedia.org/wiki/Richard_Nixon",
+   "photo": {}
+  },
+  {
+   "annee": 1975,
+   "titre": "Naissance de la république démocratique de Madagascar",
+   "resume": "Longue de 1 580 km et large de 580 km, Madagascar couvre une superficie de 591 896 km2 qui la classe quatrième île du monde, après le Groenland, la Nouvelle-Guinée et Bornéo.",
+   "cle": "1975|Madagascar",
+   "vues_wikipedia": 21740,
+   "score": 10.675,
+   "url": "https://fr.wikipedia.org/wiki/Madagascar",
+   "photo": {}
+  },
+  {
+   "annee": 2006,
+   "titre": "Saddam Hussein, ancien dictateur de l'Irak condamné à mort pour le massacre de 148…",
+   "resume": "Le 5 novembre 2006, il est jugé coupable du massacre de 148 chiites irakiens à Doujaïl en 1982 et est condamné à mort. Saddam Hussein sera finalement exécuté par pendaison le 30 décembre 2006.",
+   "cle": "2006|Saddam Hussein",
+   "vues_wikipedia": 15579,
+   "score": 12.885,
+   "url": "https://fr.wikipedia.org/wiki/Saddam_Hussein",
+   "photo": {}
+  }
+ ]
+}
