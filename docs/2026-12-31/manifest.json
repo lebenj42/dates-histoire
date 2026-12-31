@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-31",
+ "genere_le": "2026-12-31T13:01:07",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "legende": "CE JOUR DANS L'HISTOIRE — 31 décembre\n\n192 · À Rome, l'empereur romain Commode (buste) est assassiné dans sa baignoire\n406 · En Germanie, des populations barbares, notamment les Vandales…\n1810 · Les Anglais occupent la Guadeloupe\n1973 · Premier concert du groupe de hard rock australo-écossais AC/DC\n1978 · L'agitation anti-monarchiste se poursuit en Iran…\n1992 · La Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n192 : Merulana · CC BY-SA 4.0 · Wikimedia Commons\n1978 : OXLAEY.com · CC BY 2.0 · Flickr\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "evenements": [
+  {
+   "annee": 192,
+   "titre": "À Rome, l'empereur romain Commode (buste) est assassiné dans sa baignoire",
+   "resume": "À la mort de ce dernier en 180, Commode commence à régner de manière plus hostile au Sénat. Son assassinat en 192 provoque une guerre civile et la fin de la dynastie des Antonins.",
+   "cle": "192|Commode (empereur romain)",
+   "vues_wikipedia": 7509,
+   "score": 12.251,
+   "url": "https://fr.wikipedia.org/wiki/Commode_(empereur_romain)",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Commodo_vestito_da_Ercole_ai_Musei_Capitolini.jpg/1920px-Commodo_vestito_da_Ercole_ai_Musei_Capitolini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Merulana",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Commodo_vestito_da_Ercole_ai_Musei_Capitolini.jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 406,
+   "titre": "En Germanie, des populations barbares, notamment les Vandales…",
+   "resume": "La Germanie couvrait alors une large zone qui allait à l'est approximativement jusqu'à la Vistule, à l'ouest et au sud jusqu'au Rhin et au Danube qui la séparaient du monde romain.",
+   "cle": "406|Germanie",
+   "vues_wikipedia": 1385,
+   "score": 10.784,
+   "url": "https://fr.wikipedia.org/wiki/Germanie",
+   "photo": {}
+  },
+  {
+   "annee": 1810,
+   "titre": "Les Anglais occupent la Guadeloupe",
+   "resume": "La Guadeloupe (en créole guadeloupéen: Gwadloup) est un archipel des Caraïbes formant un département et région d'outre-mer français.",
+   "cle": "1810|Guadeloupe",
+   "vues_wikipedia": 26118,
+   "score": 10.834,
+   "url": "https://fr.wikipedia.org/wiki/Guadeloupe",
+   "photo": {}
+  },
+  {
+   "annee": 1973,
+   "titre": "Premier concert du groupe de hard rock australo-écossais AC/DC",
+   "resume": "AC/DC est un groupe australo-britannique de hard rock, originaire de Sydney, fondé par les frères Angus et Malcolm Young. Son premier concert a eu lieu le 31 décembre 1973.",
+   "cle": "1973|AC/DC",
+   "vues_wikipedia": 22973,
+   "score": 10.722,
+   "url": "https://fr.wikipedia.org/wiki/AC%2FDC",
+   "photo": {}
+  },
+  {
+   "annee": 1978,
+   "titre": "L'agitation anti-monarchiste se poursuit en Iran…",
+   "resume": "Le pays a une superficie de 1 648 195 km2.",
+   "cle": "1978|Iran",
+   "vues_wikipedia": 18937,
+   "score": 10.555,
+   "url": "https://fr.wikipedia.org/wiki/Iran",
+   "photo": {
+    "url": "https://live.staticflickr.com/7423/16399353516_d9c751fdd0_b.jpg",
+    "auteur": "OXLAEY.com",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "Flickr",
+    "page": "https://www.flickr.com/photos/97185651@N08/16399353516",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1992,
+   "titre": "La Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République…",
+   "resume": "La Tchécoslovaquie (en tchèque Československo, en slovaque Česko-Slovensko) est un État souverain essentiellement constitué des actuelles Tchéquie et Slovaquie, qui exista en Europe centrale durant 68 ans…",
+   "cle": "1992|Tchécoslovaquie",
+   "vues_wikipedia": 8182,
+   "score": 12.326,
+   "url": "https://fr.wikipedia.org/wiki/Tch%C3%A9coslovaquie",
+   "photo": {}
+  }
+ ]
+}
