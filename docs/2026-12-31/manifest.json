@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "genere_le": "2026-12-31T13:01:07",
+ "genere_le": "2026-12-31T14:13:21",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 31 décembre\n\n192 · À Rome, l'empereur romain Commode (buste) est assassiné dans sa baignoire\n406 · En Germanie, des populations barbares, notamment les Vandales…\n1810 · Les Anglais occupent la Guadeloupe\n1973 · Premier concert du groupe de hard rock australo-écossais AC/DC\n1978 · L'agitation anti-monarchiste se poursuit en Iran…\n1992 · La Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n192 : Merulana · CC BY-SA 4.0 · Wikimedia Commons\n1978 : OXLAEY.com · CC BY 2.0 · Flickr\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 31 décembre\n\n192 · À Rome, l'empereur romain Commode (buste) est assassiné dans sa baignoire\n406 · En Germanie, des populations barbares, notamment les Vandales…\n1810 · Les Anglais occupent la Guadeloupe\n1857 · Ottawa est choisie comme capitale de la colonie du Canada-Uni…\n1992 · La Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République…\n2016 · Signature de l'accord de la Saint-Sylvestre, en république démocratique du Congo\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n192 : Merulana · CC BY-SA 4.0 · Wikimedia Commons\n1810 : ISS/NASA/Thomas Pesquet · Public domain · Wikimedia Commons\n1857 : Unknown authorUnknown author · CC0 · Wikimedia\n1992 : Kalepom · CC0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 192,
@@ -49,33 +49,31 @@
    "vues_wikipedia": 26118,
    "score": 10.834,
    "url": "https://fr.wikipedia.org/wiki/Guadeloupe",
-   "photo": {}
-  },
-  {
-   "annee": 1973,
-   "titre": "Premier concert du groupe de hard rock australo-écossais AC/DC",
-   "resume": "AC/DC est un groupe australo-britannique de hard rock, originaire de Sydney, fondé par les frères Angus et Malcolm Young. Son premier concert a eu lieu le 31 décembre 1973.",
-   "cle": "1973|AC/DC",
-   "vues_wikipedia": 22973,
-   "score": 10.722,
-   "url": "https://fr.wikipedia.org/wiki/AC%2FDC",
-   "photo": {}
-  },
-  {
-   "annee": 1978,
-   "titre": "L'agitation anti-monarchiste se poursuit en Iran…",
-   "resume": "Le pays a une superficie de 1 648 195 km2.",
-   "cle": "1978|Iran",
-   "vues_wikipedia": 18937,
-   "score": 10.555,
-   "url": "https://fr.wikipedia.org/wiki/Iran",
    "photo": {
-    "url": "https://live.staticflickr.com/7423/16399353516_d9c751fdd0_b.jpg",
-    "auteur": "OXLAEY.com",
-    "licence": "CC BY 2.0",
-    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "Flickr",
-    "page": "https://www.flickr.com/photos/97185651@N08/16399353516",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Satellite_photo_of_Guadeloupe.jpg/1920px-Satellite_photo_of_Guadeloupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "ISS/NASA/Thomas Pesquet",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Satellite_photo_of_Guadeloupe.jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1857,
+   "titre": "Ottawa est choisie comme capitale de la colonie du Canada-Uni…",
+   "resume": "À partir du 1er juillet 1867, elle est également reine du Canada, ainsi qu'impératrice des Indes à compter du 1er mai 1876, puis enfin reine d'Australie le 1er janvier 1901.",
+   "cle": "1857|Victoria (reine)",
+   "vues_wikipedia": 39528,
+   "score": 11.194,
+   "url": "https://fr.wikipedia.org/wiki/Victoria_(reine)",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jeton_de_jeu_Victoria_reine_de_Grande_Bretagne_et_le_Prince_de_Galles%2C_vers_1863%2C_NJ12134%282%29.jpg",
+    "auteur": "Unknown authorUnknown author",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=131591132",
     "restrictions": ""
    }
   },
@@ -87,6 +85,24 @@
    "vues_wikipedia": 8182,
    "score": 12.326,
    "url": "https://fr.wikipedia.org/wiki/Tch%C3%A9coslovaquie",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Plaque_rue_de_Tch%C3%A9coslovaquie%2C_Nantes.jpg/1920px-Plaque_rue_de_Tch%C3%A9coslovaquie%2C_Nantes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Kalepom",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_rue_de_Tch%C3%A9coslovaquie,_Nantes.jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 2016,
+   "titre": "Signature de l'accord de la Saint-Sylvestre, en république démocratique du Congo",
+   "resume": "Cependant, le pays demeure instable et l'un des plus pauvres du monde et, depuis 2016, plusieurs milices y ressurgissent.",
+   "cle": "2016|République démocratique du Congo",
+   "vues_wikipedia": 43049,
+   "score": 11.268,
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_du_Congo",
    "photo": {}
   }
  ]
