@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "genere_le": "2027-01-01T13:39:21",
+ "genere_le": "2027-01-01T14:48:22",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,18 +11,8 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 1er janvier\n\n1801 · Achèvement de l'union légale des royaumes de Grande-Bretagne et d'Irlande qui forment…\n1804 · Proclamation d'indépendance de la république d'Haïti marquant la fin de la révolution\n1863 · Aux États-Unis, Abraham Lincoln proclame l'émancipation des esclaves\n1880 · Commencement de la construction du canal de Panama par Ferdinand de Lesseps\n1979 · Les États-Unis et la Chine populaire nouent des relations diplomatiques\n2003 · L'ancien leader syndical Luiz Inácio Lula da Silva dit Lula…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1804 : Bruno Le Bansais · CC BY-SA 3.0 · Wikimedia\n1863 : Adam Cuerden · Public domain · Wikimedia Commons\n1880 : Mario Roberto Duran Ortiz Mariordo · CC BY 3.0 · Wikimedia\n2003 : Ricardo Stuckert/PR · CC BY 3.0 br · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 1er janvier\n\n1804 · Proclamation d'indépendance de la république d'Haïti marquant la fin de la révolution\n1863 · Aux États-Unis, Abraham Lincoln proclame l'émancipation des esclaves\n1880 · Commencement de la construction du canal de Panama par Ferdinand de Lesseps\n1960 · Le Cameroun devient la première des 18 colonies africaines françaises à accéder à…\n1979 · Les États-Unis et la Chine populaire nouent des relations diplomatiques\n2003 · L'ancien leader syndical Luiz Inácio Lula da Silva dit Lula…\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1804 : Bruno Le Bansais · CC BY-SA 3.0 · Wikimedia\n1863 : Adam Cuerden · Public domain · Wikimedia Commons\n1880 : Issued by Compagnie Universelle Canal Océanique de Panama, r · Public domain · Wikimedia Commons\n1960 : PRA · CC BY-SA 3.0 · Wikimedia\n2003 : Ricardo Stuckert/PR · CC BY 3.0 br · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
-  {
-   "annee": 1801,
-   "titre": "Achèvement de l'union légale des royaumes de Grande-Bretagne et d'Irlande qui forment…",
-   "resume": "Le 1er janvier 1801, les royaumes de Grande-Bretagne et d'Irlande sont officiellement unis pour former le Royaume-Uni de Grande-Bretagne et d'Irlande.",
-   "cle": "1801|Grande-Bretagne (royaume)",
-   "vues_wikipedia": 2094,
-   "score": 11.142,
-   "url": "https://fr.wikipedia.org/wiki/Grande-Bretagne_(royaume)",
-   "photo": {}
-  },
   {
    "annee": 1804,
    "titre": "Proclamation d'indépendance de la république d'Haïti marquant la fin de la révolution",
@@ -68,12 +58,30 @@
    "score": 12.117,
    "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Exclusa_Miraflores_Canal_de_Panama_Panorama.jpg",
-    "auteur": "Mario Roberto Duran Ortiz Mariordo",
-    "licence": "CC BY 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Aktie_Canal_de_Panama_1880.jpg/1920px-Aktie_Canal_de_Panama_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Issued by Compagnie Universelle Canal Océanique de Panama, r",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktie_Canal_de_Panama_1880.jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1960,
+   "titre": "Le Cameroun devient la première des 18 colonies africaines françaises à accéder à…",
+   "resume": "Le territoire sous administration française accède à l'indépendance sous l'appellation de république du Cameroun le 1er janvier 1960 avec comme président Ahmadou Ahidjo.",
+   "cle": "1960|Cameroun",
+   "vues_wikipedia": 126164,
+   "score": 12.202,
+   "url": "https://fr.wikipedia.org/wiki/Cameroun",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Latex_-_Hevea_-_Cameroun.JPG",
+    "auteur": "PRA",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "Wikimedia",
-    "page": "https://commons.wikimedia.org/w/index.php?curid=3160633",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=9038298",
     "restrictions": ""
    }
   },
