@@ -1,0 +1,101 @@
+{
+ "date": "2027-01-02",
+ "genere_le": "2027-01-02T12:03:29",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "legende": "CE JOUR DANS L'HISTOIRE — 2 janvier\n\n1905 · Capitulation de Port-Arthur lors de la guerre russo-japonaise\n1942 · Jean Moulin est parachuté en France, comme représentant du général de Gaulle auprès…\n1988 · Le président américain Ronald Reagan et le Premier ministre canadien Brian Mulroney…\n2002 · Zacarias Moussaoui, premier inculpé dans l'enquête sur les attentats du 11 septembre…\n2003 · Des vents soufflant en tempête, et de fortes pluies…\n2021 · Le Kazakhstan abolit la peine de mort pour tous les crimes\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1942 : Utilisateur:Djampa - User:Djampa · CC BY-SA 4.0 · Wikimedia\n1988 : Michael Evans · Public domain · Wikimedia Commons\n2002 : Wikimedia Commons / Mu · CC BY-SA 3.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "evenements": [
+  {
+   "annee": 1905,
+   "titre": "Capitulation de Port-Arthur lors de la guerre russo-japonaise",
+   "resume": "La guerre russo-japonaise (en japonais: 日露戦争; en russe: ру́сско-япóнская войнá) se déroule du 8 février 1904 au 5 septembre 1905.",
+   "cle": "1905|Guerre russo-japonaise",
+   "vues_wikipedia": 2950,
+   "score": 11.44,
+   "url": "https://fr.wikipedia.org/wiki/Guerre_russo-japonaise",
+   "photo": {}
+  },
+  {
+   "annee": 1942,
+   "titre": "Jean Moulin est parachuté en France, comme représentant du général de Gaulle auprès…",
+   "resume": "Envoyé à Lyon par le général de Gaulle pour réunir les principaux mouvements de la Résistance française, il crée et dirige le Conseil national de la Résistance.",
+   "cle": "1942|Jean Moulin",
+   "vues_wikipedia": 144351,
+   "score": 12.319,
+   "url": "https://fr.wikipedia.org/wiki/Jean_Moulin",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Les_Clayes_sous_Bois_Monument_Jean_Moulin.jpg",
+    "auteur": "Utilisateur:Djampa - User:Djampa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=10015427",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 1988,
+   "titre": "Le président américain Ronald Reagan et le Premier ministre canadien Brian Mulroney…",
+   "resume": "Élevé à Dixon dans l'Illinois, Ronald Reagan est titulaire d'une licence en économie et en sociologie. Après l'élection présidentielle de 1988 qui est remportée par son vice-président George H.",
+   "cle": "1988|Ronald Reagan",
+   "vues_wikipedia": 21013,
+   "score": 10.645,
+   "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1920px-Official_Portrait_of_President_Reagan_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Michael Evans",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 2002,
+   "titre": "Zacarias Moussaoui, premier inculpé dans l'enquête sur les attentats du 11 septembre…",
+   "resume": "La Commission nationale sur les attaques terroristes contre les États-Unis est créée en 2002 pour expliquer comment ces attentats peuvent se produire et surtout éviter que cela ne se reproduise.",
+   "cle": "2002|Attentats du 11 septembre 2001",
+   "vues_wikipedia": 22122,
+   "score": 10.69,
+   "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Plaque_Attentat_du_11_septembre_2001%2C_Square_Thomas-Jefferson%2C_Paris_16.jpg",
+    "auteur": "Wikimedia Commons / Mu",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=11847322",
+    "restrictions": ""
+   }
+  },
+  {
+   "annee": 2003,
+   "titre": "Des vents soufflant en tempête, et de fortes pluies…",
+   "resume": "Géographiquement, l'Europe peut être considérée aussi comme une partie des supercontinents de l'Eurasie et de l'Afro-Eurasie.",
+   "cle": "2003|Europe",
+   "vues_wikipedia": 23419,
+   "score": 10.739,
+   "url": "https://fr.wikipedia.org/wiki/Europe",
+   "photo": {}
+  },
+  {
+   "annee": 2021,
+   "titre": "Le Kazakhstan abolit la peine de mort pour tous les crimes",
+   "resume": "Officiellement laïque, le Kazakhstan est un pays dont la population est à majorité musulmane, bien que la minorité russe constitue une importante communauté chrétienne.",
+   "cle": "2021|Kazakhstan",
+   "vues_wikipedia": 16779,
+   "score": 12.95,
+   "url": "https://fr.wikipedia.org/wiki/Kazakhstan",
+   "photo": {}
+  }
+ ]
+}
