@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "genere_le": "2027-01-02T12:03:29",
+ "genere_le": "2027-01-02T13:22:29",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -11,7 +11,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "legende": "CE JOUR DANS L'HISTOIRE — 2 janvier\n\n1905 · Capitulation de Port-Arthur lors de la guerre russo-japonaise\n1942 · Jean Moulin est parachuté en France, comme représentant du général de Gaulle auprès…\n1988 · Le président américain Ronald Reagan et le Premier ministre canadien Brian Mulroney…\n2002 · Zacarias Moussaoui, premier inculpé dans l'enquête sur les attentats du 11 septembre…\n2003 · Des vents soufflant en tempête, et de fortes pluies…\n2021 · Le Kazakhstan abolit la peine de mort pour tous les crimes\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1942 : Utilisateur:Djampa - User:Djampa · CC BY-SA 4.0 · Wikimedia\n1988 : Michael Evans · Public domain · Wikimedia Commons\n2002 : Wikimedia Commons / Mu · CC BY-SA 3.0 · Wikimedia\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
+ "legende": "CE JOUR DANS L'HISTOIRE — 2 janvier\n\n1905 · Capitulation de Port-Arthur lors de la guerre russo-japonaise\n1942 · Jean Moulin est parachuté en France, comme représentant du général de Gaulle auprès…\n1988 · Le président américain Ronald Reagan et le Premier ministre canadien Brian Mulroney…\n2002 · Zacarias Moussaoui, premier inculpé dans l'enquête sur les attentats du 11 septembre…\n2003 · Des vents soufflant en tempête, et de fortes pluies…\n2021 · Le Kazakhstan abolit la peine de mort pour tous les crimes\n\nLequel de ces événements connaissais-tu ? Réponds en commentaire.\nEnregistre le carrousel pour le relire.\n\nCrédits photo (libres de droit) :\n1942 : Utilisateur:Djampa - User:Djampa · CC BY-SA 4.0 · Wikimedia\n2002 : Wikimedia Commons / Mu · CC BY-SA 3.0 · Wikimedia\n2021 : Dmitry A. Mottl · CC BY-SA 3.0 · Wikimedia Commons\n\nSource des faits : Wikipédia FR.\n\n#histoire #cejourdanslhistoire #culturegenerale #histoiredefrance #anecdotehistorique #saviezvous #histoiredumonde #apprendresurinstagram #archives #memoire #chroniquehistorique #ephemeride #passe #documentaire #culture",
  "evenements": [
   {
    "annee": 1905,
@@ -49,15 +49,7 @@
    "vues_wikipedia": 21013,
    "score": 10.645,
    "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan",
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1920px-Official_Portrait_of_President_Reagan_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "auteur": "Michael Evans",
-    "licence": "Public domain",
-    "licence_url": "",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
-    "restrictions": ""
-   }
+   "photo": {}
   },
   {
    "annee": 2002,
@@ -95,7 +87,15 @@
    "vues_wikipedia": 16779,
    "score": 12.95,
    "url": "https://fr.wikipedia.org/wiki/Kazakhstan",
-   "photo": {}
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kazakhstan_Altay_2.jpg/1920px-Kazakhstan_Altay_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "auteur": "Dmitry A. Mottl",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_Altay_2.jpg",
+    "restrictions": ""
+   }
   }
  ]
 }
